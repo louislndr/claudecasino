@@ -39,7 +39,7 @@ export default function App({ initialState }: { initialState: GameState }) {
     return <Slots state={state} onChange={handleChange} onBack={() => setScreen('menu')} />;
   }
   if (screen === 'blackjack') {
-    return <Blackjack state={state} onChange={handleChange} onBack={() => setScreen('menu')} />;
+    return <Blackjack state={state} onChange={handleChange} onBack={() => setScreen('slots')} />;
   }
   if (screen === 'prizes') {
     return <PrizesScreen state={state} onBack={() => setScreen('menu')} />;
